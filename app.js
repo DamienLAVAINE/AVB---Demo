@@ -1,20 +1,8 @@
 const tracks = [
-  { name: "Ma Benz/Brigitte", file: "audio/Ma Benz 31.10.mp3", duration: "4:35" },
-  { name: "Hollywood/The Cranberries", file: "audio/Hollywood 31.10.mp3", duration: "6:16" },
   { name: "No more/AVB", file: "audio/AVB - No more 31.10 (master).mp3", duration: "3:44" },
   { name: "ALED/AVB", file: "audio/AvB - ALED 2012-1 (master).mp3", duration: "4:21" },
   { name: "Echo/AVB", file: "audio/AvB - Echo 31.10 (master).mp3", duration: "4:20" },
   { name: "Dimanche/AVB", file: "audio/AvB - Dimanche 31.10 (master).mp3", duration: "3:55" },
-  { name: "Marguerite/AVB", file: "audio/Marguerite M1312.3.mp3", duration: "6:47" },
-  { name: "Les mecs fragiles/AVB", file: "audio/lmf1312.2.mp3", duration: "4:22" },
-  { name: "A Voix basse/AVB", file: "audio/AvB² 1.1.mp3", duration: "3:48" },
-  { name: "Bestiaire/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
-  { name: "Alice au pays des merveilles/AVB", file: "audio/Alice au pays des merveille v1.1.mp3", duration: "3:49" },
-  { name: "Seum/AVB", file: "audio/Seum v6.2.mp3", duration: "3:56" },
-  { name: "Elite/AVB", file: "audio/Elite 25.1.mp3", duration: "4:15" },
-  { name: "C'est quoi ça/AVB", file: "audio/AVB - C'est quoi ça - Mix final 30.08 v2.mp3", duration: "4:33" },
-  { name: "ElectroK/AVB", file: "audio/AVB - ElectroK 06.11.mp3", duration: "04:15" },
-
 
 ];
 
